@@ -3,6 +3,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import background from '/background/stars_background.png'
 import './App.css'
+import flippered_astronaut from './assets/flippered_astronaut.png'
 
 function App() {
   //const [count, setCount] = useState(0)
@@ -12,8 +13,10 @@ function App() {
             {/*<div>*/}
             {/*  <img src={background} className="background" alt="Background"/>*/}
             {/*</div>*/}
+
             <div
-                className="h-screen bg-[url(/background/stars_background.png)] bg-cover bg-center"
+                //className="h-screen bg-[url(/background/sea_bg.png)] bg-cover bg-center"
+                className="relative h-screen bg-blue-950 bg-cover bg-center z-0"
                 // style={{backgroundImage: `url(${background})`}}
             >
                 {/*<h1 className="text-white text-6xl">Hello World</h1>*/}
@@ -31,11 +34,20 @@ function App() {
                                 <p>Contact</p>
                             </div>
                         </div>
-
                     </header>
                 </div>
+                <div className="absolute justify-start inset-0 z-0">
+                    <img src={flippered_astronaut} alt="Astronaut"/>
+                </div>
+                <div className="flex justify-center items-center h-screen z-10 relative">
+                    <p className="font-prata text-5xl">Oceanic Space Portfolio</p>
+                </div>
             </div>
+            <div className="h-screen bg-blue-950 bg-cover bg-center"
+                //className="h-screen bg-[url(/background/sea_bg2.png)] bg-cover bg-center"
+                >
 
+            </div>
             {/*<div>*/}
             {/*  <a href="https://vite.dev" target="_blank">*/}
             {/*    <img src={viteLogo} className="logo" alt="Vite logo" />*/}
